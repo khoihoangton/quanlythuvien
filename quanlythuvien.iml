@@ -11,6 +11,8 @@
       <sourceFolder url="file://$MODULE_DIR$/BT TUAN8/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/LTHDT_BT/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/BT TUAN9/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/BT_1_12/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/BT TUAN10/src" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
